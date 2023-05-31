@@ -2,4 +2,5 @@ Welcome to the ObsidianBreaker wiki!
 
 Here is the craft of the tool: have fun
 
-![obi](https://github.com/Draxtoze/ObsidianBreaker/assets/85804712/8aa63c03-4c37-4b30-8846-28bf9960cbb5)
+
+![obi_4](https://github.com/Draxtoze/ObsidianBreaker/assets/85804712/47d28867-c83c-4f8a-aa39-aea390081ec9)
